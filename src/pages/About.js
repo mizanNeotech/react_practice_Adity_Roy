@@ -1,6 +1,8 @@
+import Graphchart from "../components/Graphchart";
+
 const About = () => {
   return (
-    <div className="min-h-screen bg-gradient-to-b from-sky-300 via-sky-200 to-white">
+    <div className="min-h-screen bg-gradient-to-b from-white-300 via-sky-200 to-white">
 
       {/* ================= Section 1 ================= */}
       <section className="min-h-screen flex flex-col items-center justify-center px-6 text-center">
@@ -48,6 +50,17 @@ Focused on clean code, great design, and real results.
           </p>
         </div>
       </section>
+      {/* ================= Chart Section ================= */}
+<section className="min-h-screen flex items-center justify-center px-6">
+  <div className="max-w-4xl w-full">
+    <h2 className="text-4xl font-bold text-center mb-10">
+      Our Performance Overview
+    </h2>
+
+    <Graphchart />
+  </div>
+</section>
+
 
       {/* ================= Section 3 ================= */}
       <section className="min-h-screen px-6 py-20">

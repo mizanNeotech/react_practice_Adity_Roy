@@ -2,7 +2,7 @@ import About from "./About";
 
 const Home = () => {
   return (
-    <div className="bg-gradient-to-b from-sky-400 via-sky-200 to-white">
+    <div className="bg-gradient-to-b from-white-400 via-sky-200 to-white">
 
       {/* ================= HERO SECTION ================= */}
       <section className="flex items-center justify-center text-center px-6 min-h-[calc(100vh-6rem)]">
